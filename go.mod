@@ -3,7 +3,7 @@ module github.com/craigh33/adk-go-ollama
 go 1.26.11
 
 require (
-	github.com/ollama/ollama v0.40.21
+	github.com/ollama/ollama v0.40.22
 	google.golang.org/adk/v2 v2.8.0
 	google.golang.org/genai v1.80.0
 )

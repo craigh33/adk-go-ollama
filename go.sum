@@ -74,8 +74,8 @@ github.com/mitchellh/mapstructure v1.5.0 h1:jeMsZIYE/09sWLaz43PL7Gy6RuMjD2eJVyua
 github.com/mitchellh/mapstructure v1.5.0/go.mod h1:bFUtVrKA4DC2yAKiSyO/QUcy7e+RRV2QTWOzhPopBRo=
 github.com/ncruces/go-strftime v1.0.0 h1:HMFp8mLCTPp341M/ZnA4qaf7ZlsbTc+miZjCLOFAw7w=
 github.com/ncruces/go-strftime v1.0.0/go.mod h1:Fwc5htZGVVkseilnfgOVb9mKy6w1naJmn9CehxcKcls=
-github.com/ollama/ollama v0.40.21 h1:XlSkCKlRFD6K3eI7UmfumFwixh3FdNGbdP7dOD6ETEQ=
-github.com/ollama/ollama v0.40.21/go.mod h1:htdKX8rnftDuS6DlxinM7x2qXZo2c4gVtYz8/TzWm2Q=
+github.com/ollama/ollama v0.40.22 h1:r8EUtIkh2TnfwmLdCdUYfrIl8K+qcSzFfR64JvfGX/c=
+github.com/ollama/ollama v0.40.22/go.mod h1:htdKX8rnftDuS6DlxinM7x2qXZo2c4gVtYz8/TzWm2Q=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec h1:W09IVJc94icq4NjY3clb7Lk8O1qJ8BdBEF8z0ibU0rE=
 github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec/go.mod h1:qqbHyh8v60DhA7CoWK5oRCqLrMHRGoxYCSS9EjAz6Eo=
 github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0tI/otEQ=
